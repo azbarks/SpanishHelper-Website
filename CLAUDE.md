@@ -2,7 +2,7 @@
 
 Static marketing / support site for the Spanish My Way iOS app (source: `../spanish-helper`).
 Published as GitHub repo **azbarks/SpanishHelper-Website** with GitHub Pages (main, root) →
-https://azbarks.github.io/SpanishHelper-Website/ — `../app_web/apps.html` links to it, so keep
+https://azbarks.github.io/SpanishHelper-Website/ — `../app_web/index.html` links to it, so keep
 that repo name and the page filenames. Same structure as the ScoreIt / BookIt / GrillIt sites — plain HTML + one
 shared `style.css`, no build step, no JavaScript.
 
